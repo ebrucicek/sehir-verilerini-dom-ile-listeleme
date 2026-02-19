@@ -1,0 +1,54 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+}
+
+.section {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+.title {
+  color: white;
+  background-color: #3498db;
+  padding: 10px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.title2 {
+  color: white;
+  background-color: #3797d7;
+  padding: 10px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background-color: white;
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 6px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+
+
+
+@media (width >=768px) {
+  .section {
+    grid-template-columns: repeat(2,1fr);
+  }
+}
+
+@media (width >=1128px) {
+  .section {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
